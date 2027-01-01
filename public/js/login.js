@@ -35,10 +35,10 @@ async function login() {
         credentials: 'include',
       });
 
-      const data = await response.json();
-
       // login success-flow
       if (response.ok) {
+        const data = await response.json();
+
         // clear loginform on login
         document.getElementById('login-form').reset();
 
