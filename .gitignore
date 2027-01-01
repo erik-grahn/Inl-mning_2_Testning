@@ -1,5 +1,4 @@
 node_modules
-package-lock.json
 .DS_Store
 .env
 coverage
@@ -10,3 +9,5 @@ coverage
 /cypress/fixtures/example.json
 /cypress/support
 /cypress.env.json
+
+/dist/
