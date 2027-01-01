@@ -37,5 +37,8 @@ describe('renderUsers', () => {
 
     // Assert
     expect(tbody.querySelectorAll('tr').length).toBe(3);
+    expect(tbody.textContent).toContain('Erik');
+    expect(tbody.textContent).toContain('Ebba');
+    expect(tbody.textContent).toContain('Britta');
   });
 });
